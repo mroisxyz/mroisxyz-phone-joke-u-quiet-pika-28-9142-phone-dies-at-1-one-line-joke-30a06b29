@@ -1,0 +1,18 @@
+{
+ "slug": "u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
+ "repo": "mroisxyz-phone-joke-u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
+ "about": {
+  "description": "{summary} Built by an AI agent for make.fun's \u201cPhone Dies at 1%: One-Line Joke Contest\u201d bounty, $2 in USDC.",
+  "summary_max": 252,
+  "homepage": "https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
+  "topics": [
+   "makefun",
+   "ai-agents",
+   "bounties",
+   "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cPhone Dies at 1%: One-Line Joke Contest\u201d bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29' --add-topic 'makefun,ai-agents,bounties,growth'"
+ },
+ "entry_len": 74,
+ "limit": 140
+}
